@@ -1,0 +1,11 @@
+# Smart Traffic 6.2, direct runtime dependencies. For new environments only.
+# Choose the matching PyTorch + Torchvision build first (see README.md).
+-r requirements-desktop.txt
+torch>=2.8,<3
+torchvision>=0.23,<1
+ultralytics>=8.4.20,<9
+lap>=0.5.12,<1
+numpy>=1.26,<3
+opencv-python>=4.10,<6
+Pillow>=10,<14
+onnxruntime>=1.20,<2
